@@ -8,8 +8,7 @@ import (
 func TestLoadConfig(t *testing.T) {
 	// Create a temporary config file for testing
 	configContent := `{
-		"host": "localhost",
-		"port": 8080,
+		"listen": "localhost:8080",
 		"db_url": "postgresql://user:password@localhost:5432/myapp",
 		"cache_db_url": "redis://localhost:6379/0"
 	}`
@@ -41,11 +40,8 @@ func TestLoadConfig(t *testing.T) {
 	}
 
 	// Verify values - using actual field names from struct
-	if cfg.Host != "localhost" {
-		t.Errorf("Expected host 'localhost', got '%s'", cfg.Host)
-	}
-	if cfg.Port != 8080 {
-		t.Errorf("Expected port 8080, got %d", cfg.Port)
+	if cfg.Listen != "localhost:8080" {
+		t.Errorf("Expected listen 'localhost:8080', got '%s'", cfg.Listen)
 	}
 	if cfg.PersistendDatabaseUrl != "postgresql://user:password@localhost:5432/myapp" {
 		t.Errorf("Expected DB URL 'postgresql://user:password@localhost:5432/myapp', got '%s'", cfg.PersistendDatabaseUrl)

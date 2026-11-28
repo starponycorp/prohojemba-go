@@ -8,8 +8,7 @@ import (
 
 // Config holds the configuration parameters for the web application
 type Config struct {
-	Host                  string `json:"host"`
-	Port                  int    `json:"port"`
+	Listen                string `json:"listen"`
 	PersistendDatabaseUrl string `json:"db_url"`
 	CacheDatabaseUrl      string `json:"cache_db_url"`
 }

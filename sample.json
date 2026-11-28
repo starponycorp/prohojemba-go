@@ -1,0 +1,5 @@
+{
+    "listen": "localhost:8080",
+    "db_url": "postgresql://user:password@localhost:5432/myapp",
+    "cache_db_url": "redis://localhost:6379/0"
+}
