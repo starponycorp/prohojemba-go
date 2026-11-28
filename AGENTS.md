@@ -15,6 +15,6 @@ TempStorage: Redis, go-redis/redis (Auth tokens and cache data)
 ## Code style
 
 * don't write long functions > 40 lines
-* write tests for all new functions
+* write tests for all new functions, use default testing package
 * add comments for complex logic
 * add api description for http handlers in /docs/api
