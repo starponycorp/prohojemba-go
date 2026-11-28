@@ -4,7 +4,7 @@ Operational guide for AI agent.
 
 Backend: Go 1.27.4, gorilla/mux - http router
 Storage: PostgreSQL, driver jackc/pgx/v5
-TempStorage: Redis, go-redis/redis (Auth tokens)
+TempStorage: Redis, go-redis/redis (Auth tokens and cache data)
 
 ## Repo map
 
